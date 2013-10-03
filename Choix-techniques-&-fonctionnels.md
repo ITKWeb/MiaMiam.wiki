@@ -1,0 +1,9 @@
+### Technos
+* MongoDB : Il a l'air indiqué, et d'après ce que j'ai pu constater il a l'air de bien marcher avec node.js et mongoose, il y a pas mal de tutoriels là dessus donc pourquoi chercher compliqué ?
+* AngularJS
+* D'autres idées ? 
+
+
+### Fonctionnalités
+* Pouvoir ajouter un utilisateur (conducteur ou pas)
+* Pour un repas : afficher qui va au cirad, d'un côté les voitures et de l'autre les passagers (?), affecter un passager à une voiture
