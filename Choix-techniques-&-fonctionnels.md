@@ -5,5 +5,12 @@
 
 
 ### Fonctionnalités
-* Pouvoir ajouter un utilisateur (conducteur ou pas)
+* Pouvoir ajouter un utilisateur (conducteur ou pas) 
+
+* associer un véhicule à un utilisateur avec nb de places
+
 * Pour un repas : afficher qui va au cirad, d'un côté les voitures et de l'autre les passagers (?), affecter un passager à une voiture
+
+* choisir un horaire de départ ou de retour
+
+* pouvoir ajouter une remarque ou contrainte
