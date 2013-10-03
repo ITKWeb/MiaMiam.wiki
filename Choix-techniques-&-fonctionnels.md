@@ -3,6 +3,8 @@
 * AngularJS
 * D'autres idées ? 
 
+* Pistes de technos : Cassandra + Spring MVC REST + jackson (voir :  http://www.slideshare.net/julien.dubois/nouveau-look-pour-une-nouvelle-vie-version-spciale-ippon )
+
 
 ### Fonctionnalités
 * Pouvoir ajouter un utilisateur (conducteur ou pas) 
