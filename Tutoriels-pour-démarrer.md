@@ -4,5 +4,6 @@ http://atinux.developpez.com/tutoriels/javascript/mongodb-nodejs-mongoose/
 http://www.mongodb.org/# >> TRY IT OUT
 
 ## Node.JS (?)
+http://lab.arnaud-huc.fr/installer-angularjs/  
 
 ## AngularJS
