@@ -6,7 +6,7 @@ http://www.mongodb.org/# >> TRY IT OUT
 http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/
 
 ## Node.JS (?)
-http://lab.arnaud-huc.fr/installer-angularjs/  
+http://lab.arnaudhuc.fr/installer-angularjs/  
 
 http://cwbuecheler.com/web/tutorials/2013/node-express-mongo/
 
